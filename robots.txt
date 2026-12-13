@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /kiitos/
+Disallow: /en/kiitos/
 
 Sitemap: https://roshtransport.fi/sitemap.xml
